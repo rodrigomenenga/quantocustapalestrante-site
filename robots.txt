@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://quantocustapalestrante.com.br/sitemap.xml
+
+# Agent/LLM reference: https://quantocustapalestrante.com.br/llms.txt
