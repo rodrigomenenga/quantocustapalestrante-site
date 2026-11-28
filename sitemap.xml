@@ -7,7 +7,26 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://quantocustapalestrante.com.br/assets/img/og.webp</image:loc>
-      <image:title>Quanto custa contratar um palestrante</image:title>
+      <image:title>Quanto custa contratar um palestrante para empresas</image:title>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://quantocustapalestrante.com.br/about.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://quantocustapalestrante.com.br/contact.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quantocustapalestrante.com.br/privacy.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>
