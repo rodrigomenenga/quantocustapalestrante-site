@@ -139,8 +139,27 @@
       <p class="section-kicker">Contato</p>
       <h2>Conte rapidamente o contexto do seu evento</h2>
       <p>Quanto mais claro o objetivo, melhor a proposta. Sem formulário interrogatório de cartório.</p>
-      <div class="form-embed" data-form-provider="pending" data-form-site="quantocustapalestrante.com.br">
-        <p><strong>Formulário em definição.</strong> Campos finais: nome, e-mail, WhatsApp, cidade/UF, data prevista e mensagem/contexto.</p>
+      <div class="form-embed fallback-contact" data-form-provider="interim-mailto" data-form-site="quantocustapalestrante.com.br" data-subject-prefix="[Lead quantocustapalestrante.com.br]">
+        <p><strong>Formulário dedicado em implantação.</strong> Este formulário provisório já usa os campos finais e abre um e-mail estruturado para envio.</p>
+        <form class="lead-form" data-lead-form>
+          <input type="hidden" name="site_origem" value="quantocustapalestrante.com.br">
+          <input type="hidden" name="pagina_origem" value="https://quantocustapalestrante.com.br/">
+          <input type="hidden" name="utm_source" value="">
+          <input type="hidden" name="utm_medium" value="">
+          <input type="hidden" name="utm_campaign" value="">
+          <input type="hidden" name="utm_term" value="">
+          <input type="hidden" name="utm_content" value="">
+          <div class="form-grid">
+            <label>Nome<input name="name" autocomplete="name" required></label>
+            <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+            <label>WhatsApp<input name="whatsapp" autocomplete="tel" inputmode="tel" required></label>
+            <label>Cidade/UF<input name="city_state" autocomplete="address-level2" required></label>
+            <label>Data prevista do evento<input name="event_date_text" placeholder="Ex.: maio/2027, ainda a definir"></label>
+            <label class="full">Mensagem/contexto<textarea name="message_context" rows="5" placeholder="Público, formato, objetivo do evento e qualquer restrição importante." required></textarea></label>
+          </div>
+          <button class="button primary" type="submit">Gerar e-mail de proposta</button>
+        </form>
+        <p class="form-note">Destino: contrate@porexemplo.pe, com cópia para kennethcorrea@gmail.com. O provedor final — Tally/Fillout/Formspree — substituirá este fallback quando custom recipients, subject e Reply-To estiverem validados.</p>
       </div>
     </section>
 
