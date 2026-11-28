@@ -242,8 +242,8 @@
       <p class="section-kicker">Contato</p>
       <h2>Conte rapidamente o contexto do seu evento</h2>
       <p>Quanto mais claro o contexto, mais útil o orçamento: cidade, data, público, formato, objetivo, verba aproximada, tema, direitos de gravação e nomes já considerados.</p>
-      <div class="form-embed fallback-contact" data-form-provider="interim-mailto" data-form-site="quantocustapalestrante.com.br" data-subject-prefix="[Lead quantocustapalestrante.com.br]">
-        <p><strong>Formulário dedicado em implantação.</strong> Este formulário provisório já usa os campos finais e abre um e-mail estruturado para envio.</p>
+      <div class="form-embed fallback-contact" data-form-provider="cloudflare-worker" data-form-site="quantocustapalestrante.com.br" data-subject-prefix="[Lead quantocustapalestrante.com.br]">
+        <p><strong>Formulário seguro ativo.</strong> Os dados são enviados por endpoint server-side; se a entrega falhar, a página gera um e-mail estruturado como fallback.</p>
         <form class="lead-form" data-lead-form>
           <input type="hidden" name="site_origem" value="quantocustapalestrante.com.br">
           <input type="hidden" name="pagina_origem" value="https://quantocustapalestrante.com.br/">
@@ -262,7 +262,7 @@
           </div>
           <button class="button primary" type="submit">Gerar e-mail de orçamento</button>
         </form>
-        <p class="form-note">Destino: contrate@porexemplo.pe, com cópia para kennethcorrea@gmail.com. O provedor final — Tally/Fillout/Formspree — substituirá este fallback quando custom recipients, subject e Reply-To estiverem validados.</p>
+        <p class="form-note">Destino: contrate@porexemplo.pe, com cópia para kennethcorrea@gmail.com. Reply-To usa o e-mail informado pelo lead; fallback manual fica disponível se o envio automático falhar.</p>
       </div>
     </section>
 
